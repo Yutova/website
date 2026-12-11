@@ -236,6 +236,14 @@
         box-shadow: 0 10px 25px rgba(32, 32, 31, 0.15);
       }
 
+      .nav-download-btn svg {
+        width: 16px;
+        height: 16px;
+        flex-shrink: 0;
+        fill: currentColor;
+        transform: translateY(-0.5px);
+      }
+
       .btn.light {
         background: transparent;
         color: var(--ink);
@@ -378,12 +386,136 @@
 
       .hero-actions {
         display: flex;
+        align-items: center;
         gap: 12px;
         flex-wrap: wrap;
       }
 
+      .btn-app-store {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        min-height: 56px;
+        padding: 10px 22px;
+        border-radius: 16px;
+        border: 1px solid var(--ink);
+        background: var(--ink);
+        color: var(--color-on-dark);
+        text-align: left;
+        transition:
+          transform 0.25s ease,
+          box-shadow 0.25s ease,
+          background-color 0.25s ease;
+        cursor: pointer;
+      }
+
+      .btn-app-store:hover {
+        transform: translateY(-2px);
+        background: #2c2c2a;
+        box-shadow: 0 12px 28px rgba(32, 32, 31, 0.22);
+      }
+
+      .bg-section .btn-app-store {
+        border-color: rgba(255, 253, 250, 0.22);
+      }
+
+      .btn-app-store svg {
+        width: 22px;
+        height: 22px;
+        flex-shrink: 0;
+        fill: currentColor;
+      }
+
+      .btn-app-store-text {
+        display: flex;
+        flex-direction: column;
+        line-height: 1.15;
+      }
+
+      .btn-app-store-kicker {
+        font-size: 11px;
+        font-weight: 500;
+        letter-spacing: 0.01em;
+        color: rgba(255, 253, 250, 0.82);
+      }
+
+      .btn-app-store-title {
+        font-size: 17px;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        color: var(--color-on-dark);
+      }
+
+      .hero-actions .btn.light {
+        min-height: 56px;
+        padding: 0 24px;
+        border-radius: 16px;
+        background: var(--color-on-dark);
+        border: 1px solid var(--line);
+        color: var(--ink);
+        font-size: 15px;
+        font-weight: 600;
+      }
+
+      .hero-actions .btn.light:hover {
+        background: var(--paper-2);
+        border-color: rgba(32, 32, 31, 0.22);
+        box-shadow: 0 10px 24px rgba(44, 41, 34, 0.08);
+      }
+
+      .hero-rating-badge {
+        display: inline-flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 20px;
+        padding: 7px 14px;
+        border-radius: var(--radius-pill);
+        background: var(--color-on-dark);
+        border: 1px solid var(--line);
+        font-size: 13px;
+        line-height: 1.3;
+        transition:
+          transform 0.2s ease,
+          border-color 0.2s ease,
+          box-shadow 0.2s ease;
+      }
+
+      .hero-rating-badge:hover {
+        transform: translateY(-1px);
+        border-color: rgba(56, 97, 63, 0.35);
+        box-shadow: 0 6px 16px rgba(44, 41, 34, 0.06);
+      }
+
+      .hero-rating-badge:hover .hero-rating-source {
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+
+      .hero-rating-score {
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+        color: #d48b17;
+        font-weight: 700;
+      }
+
+      .hero-rating-label {
+        color: var(--ink);
+        font-weight: 600;
+      }
+
+      .hero-rating-dot {
+        color: rgba(32, 32, 31, 0.25);
+      }
+
+      .hero-rating-source {
+        color: var(--accent);
+        font-weight: 600;
+      }
+
       .hero-note {
-        margin-top: 22px;
+        margin-top: 14px;
         color: #55534e;
         font-size: 13px;
       }
@@ -519,6 +651,196 @@
         margin: 0;
       }
 
+      /* Comparison Section */
+      .comparison-section {
+        background: var(--white);
+      }
+
+      .comparison-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 22px;
+        align-items: stretch;
+      }
+
+      .comparison-card {
+        display: flex;
+        flex-direction: column;
+        padding: 32px 28px 26px;
+        border-radius: 24px;
+        border: 1px solid var(--line);
+        background: var(--color-on-dark);
+        transition:
+          transform 0.25s ease,
+          box-shadow 0.25s ease;
+      }
+
+      .comparison-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 14px 36px rgba(44, 41, 34, 0.08);
+      }
+
+      .comparison-card-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 20px;
+      }
+
+      .comparison-kicker {
+        font-size: 11.5px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+
+      .comparison-pill {
+        display: inline-flex;
+        align-items: center;
+        padding: 4px 11px;
+        border-radius: var(--radius-pill);
+        background: var(--paper-2);
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 600;
+        white-space: nowrap;
+      }
+
+      .comparison-card h3 {
+        font-size: 24px;
+        font-weight: 600;
+        line-height: 1.25;
+        letter-spacing: -0.03em;
+        margin-bottom: 14px;
+      }
+
+      .comparison-body {
+        margin: 0 0 22px;
+        color: var(--muted);
+        font-size: 15px;
+        line-height: 1.6;
+      }
+
+      .comparison-list {
+        list-style: none;
+        padding: 0;
+        margin: 0 0 24px;
+        display: grid;
+        gap: 11px;
+      }
+
+      .comparison-list li {
+        position: relative;
+        padding-left: 22px;
+        font-size: 14.5px;
+        line-height: 1.45;
+        color: var(--ink);
+      }
+
+      .comparison-list li::before {
+        content: "×";
+        position: absolute;
+        left: 0;
+        top: -1px;
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 1.35;
+        color: var(--muted);
+        opacity: 0.75;
+      }
+
+      .comparison-footer {
+        margin-top: auto;
+        padding-top: 18px;
+        border-top: 1px solid var(--line);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-size: 13.5px;
+        line-height: 1.4;
+      }
+
+      .comparison-best {
+        color: var(--muted);
+        font-weight: 500;
+      }
+
+      /* Featured Yutova Card */
+      .comparison-card-featured {
+        background: var(--ink);
+        color: var(--color-on-dark);
+        border-color: rgba(255, 253, 250, 0.08);
+        box-shadow: var(--shadow-lg);
+      }
+
+      .comparison-card-featured:hover {
+        box-shadow: 0 28px 80px rgba(32, 32, 31, 0.22);
+      }
+
+      .comparison-card-featured .comparison-kicker {
+        color: #a5cca9;
+      }
+
+      .comparison-card-featured .comparison-pill {
+        background: rgba(165, 204, 169, 0.16);
+        color: #cde6cf;
+        border: 1px solid rgba(165, 204, 169, 0.28);
+      }
+
+      .comparison-card-featured h3 {
+        color: var(--color-on-dark);
+      }
+
+      .comparison-card-featured .comparison-body {
+        color: rgba(255, 253, 250, 0.78);
+      }
+
+      .comparison-card-featured .comparison-body strong {
+        color: var(--color-on-dark);
+        font-weight: 600;
+      }
+
+      .comparison-card-featured .comparison-list li {
+        color: rgba(255, 253, 250, 0.9);
+      }
+
+      .comparison-card-featured .comparison-list li::before {
+        content: "✓";
+        font-size: 14px;
+        top: 0;
+        color: #a5cca9;
+        opacity: 1;
+      }
+
+      .comparison-card-featured .comparison-footer {
+        border-top-color: rgba(255, 253, 250, 0.12);
+      }
+
+      .comparison-card-featured .comparison-best {
+        color: #a5cca9;
+        font-weight: 600;
+      }
+
+      .comparison-demo-link {
+        color: var(--color-on-dark);
+        font-weight: 600;
+        white-space: nowrap;
+        text-decoration: underline;
+        text-underline-offset: 4px;
+        text-decoration-color: rgba(255, 253, 250, 0.42);
+        transition:
+          color 0.2s ease,
+          text-decoration-color 0.2s ease;
+      }
+
+      .comparison-demo-link:hover {
+        color: #a5cca9;
+        text-decoration-color: #a5cca9;
+      }
+
       .how-works {
         background: var(--white);
       }
@@ -532,13 +854,14 @@
       }
 
       .step-card {
-        background: var(--paper);
+        background: var(--color-on-dark);
         border: 1px solid var(--line);
-        border-radius: var(--radius-xl);
+        border-radius: 24px;
         padding: 36px 30px;
         display: flex;
         flex-direction: column;
         min-height: 220px;
+        box-shadow: 0 4px 20px rgba(44, 41, 34, 0.04);
         transition:
           transform 0.25s ease,
           box-shadow 0.25s ease;
@@ -546,7 +869,7 @@
 
       .step-card:hover {
         transform: translateY(-3px);
-        box-shadow: 0 12px 30px rgba(44, 41, 34, 0.06);
+        box-shadow: 0 14px 34px rgba(44, 41, 34, 0.08);
       }
 
       .step-flow-arrow {
@@ -1070,10 +1393,11 @@
       }
 
       .feature {
-        padding: 34px 30px;
+        padding: 30px 26px;
         border: 1px solid var(--line);
-        border-radius: var(--radius-xl);
-        background: var(--white);
+        border-radius: 24px;
+        background: var(--color-on-dark);
+        box-shadow: 0 4px 20px rgba(44, 41, 34, 0.04);
         display: flex;
         flex-direction: column;
         min-height: 200px;
@@ -1084,18 +1408,43 @@
 
       .feature:hover {
         transform: translateY(-3px);
-        box-shadow: 0 12px 30px rgba(44, 41, 34, 0.05);
+        box-shadow: 0 14px 34px rgba(44, 41, 34, 0.08);
       }
 
       .feature-icon {
-        display: block;
-        width: 34px;
-        height: 34px;
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        border-radius: 12px;
+        background: var(--soft);
+        margin-bottom: 20px;
+        flex-shrink: 0;
+      }
+
+      .feature-icon::before {
+        content: "";
+        width: 21px;
+        height: 21px;
         background-color: var(--accent);
         mask: var(--feature-icon) center / contain no-repeat;
         -webkit-mask: var(--feature-icon) center / contain no-repeat;
-        margin-bottom: 24px;
-        flex-shrink: 0;
+      }
+
+      .feature-icon-svg::before {
+        display: none;
+      }
+
+      .feature-icon-svg svg {
+        width: 21px;
+        height: 21px;
+        fill: none;
+        stroke: var(--accent);
+        stroke-width: 1.85;
+        stroke-linecap: round;
+        stroke-linejoin: round;
       }
 
       .feature-icon-reflections {
@@ -1138,9 +1487,586 @@
         line-height: 1.5;
       }
 
+      /* Writing Modes Section */
+      .modes-section {
+        background: var(--white);
+      }
+
+      .modes-showcase {
+        background: var(--color-on-dark);
+        border: 1px solid var(--line);
+        border-radius: 28px;
+        padding: 32px;
+        box-shadow: 0 4px 20px rgba(44, 41, 34, 0.04);
+      }
+
+      .modes-grid {
+        display: grid;
+        grid-template-columns: 1.04fr 0.96fr;
+        gap: 32px;
+        align-items: stretch;
+      }
+
+      .modes-controls {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .modes-kicker {
+        font-size: 11.5px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin-bottom: 14px;
+      }
+
+      .modes-tabs {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+        margin-bottom: 24px;
+      }
+
+      .mode-tab {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+        padding: 16px 14px;
+        border-radius: 20px;
+        border: 1px solid var(--line);
+        background: var(--paper);
+        color: var(--ink);
+        cursor: pointer;
+        transition:
+          background-color 0.2s ease,
+          border-color 0.2s ease,
+          color 0.2s ease,
+          transform 0.2s ease,
+          box-shadow 0.2s ease;
+      }
+
+      .mode-tab:hover {
+        transform: translateY(-2px);
+        border-color: rgba(56, 97, 63, 0.35);
+      }
+
+      .mode-tab.is-active {
+        background: var(--accent);
+        border-color: var(--accent);
+        color: var(--color-on-dark);
+        box-shadow: 0 10px 24px rgba(56, 97, 63, 0.2);
+      }
+
+      .mode-tab-icon {
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--soft);
+        color: var(--accent);
+        margin-bottom: 12px;
+        transition:
+          background-color 0.2s ease,
+          color 0.2s ease;
+      }
+
+      .mode-tab.is-active .mode-tab-icon {
+        background: rgba(255, 253, 250, 0.18);
+        color: var(--color-on-dark);
+      }
+
+      .mode-tab-icon svg {
+        width: 16px;
+        height: 16px;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 1.9;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .mode-tab-title {
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 1.25;
+        margin-bottom: 4px;
+      }
+
+      .mode-tab-sub {
+        font-size: 12.5px;
+        line-height: 1.35;
+        color: var(--muted);
+      }
+
+      .mode-tab.is-active .mode-tab-sub {
+        color: rgba(255, 253, 250, 0.84);
+      }
+
+      .mode-detail {
+        display: none;
+        flex-direction: column;
+        flex-grow: 1;
+        padding: 22px 22px 20px;
+        border-radius: 20px;
+        background: var(--paper);
+        border: 1px solid var(--line);
+      }
+
+      .mode-detail.is-active {
+        display: flex;
+      }
+
+      .mode-detail h3 {
+        font-size: 21px;
+        font-weight: 600;
+        letter-spacing: -0.025em;
+        margin: 0 0 8px;
+      }
+
+      .mode-detail > p {
+        margin: 0 0 18px;
+        color: var(--muted);
+        font-size: 14.5px;
+        line-height: 1.55;
+      }
+
+      .mode-detail-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: grid;
+        gap: 9px;
+      }
+
+      .mode-detail-list li {
+        position: relative;
+        padding-left: 20px;
+        font-size: 14px;
+        line-height: 1.45;
+        color: var(--ink);
+      }
+
+      .mode-detail-list li::before {
+        content: "✓";
+        position: absolute;
+        left: 0;
+        top: 0;
+        color: var(--accent);
+        font-weight: 700;
+        font-size: 13px;
+      }
+
+      .mode-practice-options {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        margin-top: 16px;
+        padding-top: 16px;
+        border-top: 1px solid var(--line);
+      }
+
+      .mode-practice-option {
+        text-align: left;
+        padding: 12px 14px;
+        border-radius: 14px;
+        border: 1px solid var(--line);
+        background: var(--color-on-dark);
+        cursor: pointer;
+        transition:
+          border-color 0.2s ease,
+          background-color 0.2s ease;
+      }
+
+      .mode-practice-option.is-active {
+        border-color: var(--accent);
+        background: #edf2ea;
+      }
+
+      .mode-practice-option strong {
+        display: block;
+        font-size: 13.5px;
+        font-weight: 700;
+        color: var(--ink);
+        margin-bottom: 3px;
+      }
+
+      .mode-practice-option span {
+        display: block;
+        font-size: 12.5px;
+        line-height: 1.4;
+        color: var(--muted);
+      }
+
+      /* Right Live App Preview */
+      .modes-preview {
+        background: var(--paper);
+        border: 1px solid var(--line);
+        border-radius: 22px;
+        padding: 22px;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .mode-preview-panel {
+        display: none;
+        flex-direction: column;
+        gap: 14px;
+        flex-grow: 1;
+      }
+
+      .mode-preview-panel.is-active {
+        display: flex;
+      }
+
+      .app-mock-header {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 12px;
+      }
+
+      .app-mock-title {
+        font-size: 20px;
+        font-weight: 600;
+        letter-spacing: -0.025em;
+        color: var(--ink);
+      }
+
+      .app-mock-subtitle {
+        font-size: 12.5px;
+        color: var(--muted);
+      }
+
+      .app-mock-preview-pill {
+        padding: 3px 10px;
+        border-radius: var(--radius-pill);
+        background: var(--color-on-dark);
+        border: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 10.5px;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        white-space: nowrap;
+      }
+
+      .modes-preview {
+        user-select: none;
+      }
+
+      .app-mock-chips,
+      .app-mock-card,
+      .app-mock-editor,
+      .app-mock-actions {
+        pointer-events: none;
+      }
+
+      .app-mock-chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+
+      .app-mock-chip {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 6px 12px;
+        border-radius: var(--radius-pill);
+        background: var(--color-on-dark);
+        border: 1px solid var(--line);
+        font-size: 12.5px;
+        font-weight: 500;
+        color: var(--ink);
+      }
+
+      .app-mock-card {
+        background: var(--color-on-dark);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        padding: 16px 18px;
+      }
+
+      .app-mock-card-eyebrow {
+        font-size: 10.5px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--accent);
+        margin-bottom: 6px;
+      }
+
+      .app-mock-prompt {
+        font-size: 15.5px;
+        font-weight: 600;
+        line-height: 1.45;
+        color: var(--ink);
+      }
+
+      .app-mock-editor {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        min-height: 130px;
+        background: var(--color-on-dark);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        padding: 16px 18px;
+        flex-grow: 1;
+      }
+
+      .app-mock-placeholder {
+        font-size: 14.5px;
+        line-height: 1.5;
+        color: var(--muted);
+        opacity: 0.85;
+      }
+
+      .app-mock-toolbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        margin-top: 16px;
+      }
+
+      .app-mock-scan {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 6px 12px;
+        border-radius: var(--radius-pill);
+        background: var(--paper);
+        border: 1px solid var(--line);
+        color: var(--accent);
+        font-size: 12.5px;
+        font-weight: 600;
+      }
+
+      .app-mock-scan svg,
+      .app-mock-mic svg {
+        width: 15px;
+        height: 15px;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 1.9;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        flex-shrink: 0;
+      }
+
+      .app-mock-mic {
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--soft);
+        color: var(--accent);
+      }
+
+      .app-mock-actions {
+        display: grid;
+        grid-template-columns: 1fr 1.25fr;
+        gap: 10px;
+      }
+
+      .app-mock-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px 14px;
+        border-radius: var(--radius-pill);
+        font-size: 13px;
+        font-weight: 600;
+        border: 1px solid var(--line);
+        background: var(--color-on-dark);
+        color: var(--accent);
+      }
+
+      .app-mock-btn.is-primary {
+        background: var(--accent);
+        border-color: var(--accent);
+        color: var(--color-on-dark);
+      }
+
+      .app-mock-segmented {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4px;
+        padding: 4px;
+        border-radius: var(--radius-pill);
+        background: var(--color-on-dark);
+        border: 1px solid var(--line);
+      }
+
+      .app-mock-seg-btn {
+        padding: 8px 12px;
+        border-radius: var(--radius-pill);
+        border: none;
+        background: transparent;
+        color: var(--muted);
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+        transition:
+          background-color 0.2s ease,
+          color 0.2s ease;
+      }
+
+      .app-mock-seg-btn.is-active {
+        background: var(--accent);
+        color: var(--color-on-dark);
+      }
+
+      .app-practice-view {
+        display: none;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .app-practice-view.is-active {
+        display: flex;
+      }
+
+      .app-template-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 10px 14px;
+        border-radius: 12px;
+        background: var(--paper);
+        font-size: 13.5px;
+        font-weight: 600;
+        color: var(--ink);
+      }
+
+      .app-template-pill {
+        padding: 3px 9px;
+        border-radius: var(--radius-pill);
+        background: var(--soft);
+        color: var(--accent);
+        font-size: 11.5px;
+        font-weight: 600;
+        white-space: nowrap;
+      }
+
+      .app-challenge-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        margin-bottom: 8px;
+      }
+
+      .app-challenge-progress {
+        height: 6px;
+        border-radius: var(--radius-pill);
+        background: var(--paper-2);
+        overflow: hidden;
+        margin: 12px 0;
+      }
+
+      .app-challenge-progress > span {
+        display: block;
+        width: 43%;
+        height: 100%;
+        background: var(--accent);
+        border-radius: var(--radius-pill);
+      }
+
       .library {
         background: var(--paper-2);
         overflow: hidden;
+      }
+
+      .library-highlights {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 22px;
+        margin-bottom: 48px;
+      }
+
+      .library-highlight-card {
+        display: flex;
+        flex-direction: column;
+        text-align: left;
+        padding: 30px 26px 24px;
+        border-radius: 24px;
+        border: 1px solid var(--line);
+        background: var(--color-on-dark);
+        box-shadow: 0 4px 20px rgba(44, 41, 34, 0.04);
+        transition:
+          transform 0.25s ease,
+          box-shadow 0.25s ease;
+      }
+
+      .library-highlight-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 14px 34px rgba(44, 41, 34, 0.08);
+      }
+
+      .library-highlight-icon {
+        width: 44px;
+        height: 44px;
+        border-radius: 12px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 20px;
+        background: var(--soft);
+        color: var(--accent);
+      }
+
+      .library-highlight-icon.is-warm {
+        background: rgba(196, 108, 72, 0.14);
+        color: #c46c48;
+      }
+
+      .library-highlight-icon svg {
+        width: 21px;
+        height: 21px;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 1.8;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .library-highlight-card h3 {
+        font-size: 22px;
+        font-weight: 600;
+        line-height: 1.28;
+        letter-spacing: -0.03em;
+        min-height: 56px;
+        margin: 0 0 12px;
+      }
+
+      .library-highlight-card p {
+        margin: 0 0 24px;
+        color: var(--muted);
+        font-size: 14.5px;
+        line-height: 1.6;
+      }
+
+      .library-highlight-footer {
+        margin-top: auto;
+        padding-top: 16px;
+        border-top: 1px solid var(--line);
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--accent);
+      }
+
+      .library-highlight-card.is-warm .library-highlight-footer {
+        color: #c46c48;
       }
 
       .library-marquee {
@@ -1218,35 +2144,22 @@
 
       .library-card {
         width: 377px;
-        min-height: 490px;
-        padding: 28px 24px 20px;
+        padding: 28px 24px;
         border-radius: 24px;
-        background: var(--white);
+        border: 1px solid var(--line);
+        background: var(--color-on-dark);
         overflow: hidden;
         flex-shrink: 0;
         display: flex;
         flex-direction: column;
-        justify-content: space-between;
+        justify-content: center;
+        align-items: center;
         box-shadow: 0 4px 20px rgba(44, 41, 34, 0.04);
-      }
-
-      .library-card h3 {
-        font-size: 22px;
-        line-height: 1.25;
-        margin: 0;
-        font-weight: 600;
-      }
-
-      .library-card p {
-        margin: 8px 0 16px;
-        color: var(--muted);
-        font-size: 14px;
-        line-height: 1.45;
       }
 
       .library-card .phone {
         width: 190px;
-        margin: auto auto 0;
+        margin: 0 auto;
         text-align: center;
         transform: rotate(0);
       }
@@ -1404,16 +2317,16 @@
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 22px;
-        max-width: 1060px;
-        margin: 0 auto;
+        align-items: stretch;
       }
 
       .pricing-card {
         position: relative;
-        padding: 32px 28px;
+        padding: 30px 26px 24px;
         border: 1px solid var(--line);
-        border-radius: 22px;
-        background: var(--white);
+        border-radius: 24px;
+        background: var(--color-on-dark);
+        box-shadow: 0 4px 20px rgba(44, 41, 34, 0.04);
         display: flex;
         flex-direction: column;
         justify-content: flex-start;
@@ -1452,7 +2365,10 @@
       .pricing-amount {
         margin: 12px 0 2px;
         font-family: var(--font-family);
-        font-size: 38px;
+        font-size: 40px;
+        font-weight: 600;
+        letter-spacing: -0.03em;
+        font-variant-numeric: tabular-nums;
         line-height: 1;
       }
 
@@ -1469,21 +2385,35 @@
         color: var(--muted);
         font-family: var(--font-family);
         font-size: 14px;
+        font-weight: 500;
+        letter-spacing: 0;
       }
 
       .pricing-description {
-        min-height: 42px;
-        margin: 12px 0 22px;
+        min-height: 62px;
+        margin: 12px 0 20px;
+        padding-bottom: 20px;
+        border-bottom: 1px solid var(--line);
         color: var(--muted);
         font-size: 14px;
         line-height: 1.5;
+      }
+
+      .pricing-list-label {
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin: 0 0 10px;
       }
 
       .pricing-card ul {
         display: flex;
         flex-direction: column;
         justify-content: flex-start;
-        margin: 0 0 24px;
+        gap: 10px;
+        margin: 0 0 26px;
         padding: 0;
         list-style: none;
         flex-grow: 1;
@@ -1492,16 +2422,17 @@
       .pricing-card li {
         display: flex;
         align-items: flex-start;
-        gap: 8px;
-        padding: 8px 0;
-        border-top: 1px solid var(--line);
+        gap: 10px;
         font-size: 14px;
         line-height: 1.45;
+        color: var(--ink);
       }
 
       .pricing-card li::before {
-        color: var(--muted);
-        content: "—";
+        color: var(--accent);
+        content: "✓";
+        font-weight: 700;
+        font-size: 13.5px;
         flex-shrink: 0;
         line-height: 1.45;
       }
@@ -1546,6 +2477,74 @@
         background: #5b7d60;
         border-color: #5b7d60;
         box-shadow: 0 10px 25px rgba(106, 143, 112, 0.35);
+      }
+
+      /* Reviews Section */
+      .reviews-section {
+        background: var(--paper-2);
+        padding: 88px 0;
+      }
+
+      .reviews-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 22px;
+        align-items: stretch;
+      }
+
+      .review-card {
+        display: flex;
+        flex-direction: column;
+        padding: 28px 26px 24px;
+        border: 1px solid var(--line);
+        border-radius: 24px;
+        background: var(--color-on-dark);
+        box-shadow: 0 4px 20px rgba(44, 41, 34, 0.04);
+        transition:
+          transform 0.25s ease,
+          box-shadow 0.25s ease;
+      }
+
+      .review-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 14px 34px rgba(44, 41, 34, 0.08);
+      }
+
+      .review-card-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 18px;
+      }
+
+      .review-stars {
+        color: #e09619;
+        font-size: 14px;
+        letter-spacing: 0.08em;
+        line-height: 1;
+      }
+
+      .review-source {
+        color: var(--accent);
+        font-size: 12.5px;
+        font-weight: 600;
+        white-space: nowrap;
+      }
+
+      .review-quote {
+        margin: 0 0 20px;
+        color: var(--ink);
+        font-size: 15px;
+        line-height: 1.6;
+        flex-grow: 1;
+      }
+
+      .review-author {
+        margin-top: auto;
+        color: var(--muted);
+        font-size: 13.5px;
+        font-weight: 500;
       }
 
       .faq-section {
@@ -1766,6 +2765,27 @@
           grid-template-columns: repeat(2, 1fr);
         }
 
+        .comparison-grid,
+        .library-highlights,
+        .reviews-grid,
+        .modes-grid {
+          grid-template-columns: 1fr;
+          max-width: 540px;
+          margin: 0 auto;
+        }
+
+        .modes-showcase {
+          padding: 22px 18px;
+        }
+
+        .library-highlights {
+          margin-bottom: 36px;
+        }
+
+        .library-highlight-card h3 {
+          min-height: auto;
+        }
+
         .pricing-grid {
           grid-template-columns: 1fr;
           max-width: 440px;
@@ -1835,6 +2855,24 @@
           );
         }
 
+        .comparison-card {
+          padding: 26px 22px 22px;
+        }
+
+        .reviews-section {
+          padding: 64px 0;
+        }
+
+        .modes-tabs,
+        .mode-practice-options,
+        .app-mock-actions {
+          grid-template-columns: 1fr;
+        }
+
+        .comparison-card h3 {
+          font-size: 22px;
+        }
+
         .phone-stage {
           min-height: 520px;
         }
@@ -1866,18 +2904,8 @@
 
         .library-card {
           width: min(80vw, 290px);
-          min-height: 420px;
-          padding: 20px 18px 16px;
+          padding: 20px 18px;
           border-radius: 20px;
-        }
-
-        .library-card h3 {
-          font-size: 18px;
-        }
-
-        .library-card p {
-          font-size: 13px;
-          margin: 6px 0 12px;
         }
 
         .library-card .phone {
@@ -2080,12 +3108,18 @@
         <a href="#faq">FAQ</a>
       </div>
       <a
-        class="btn app-download-btn"
+        class="btn btn-dark nav-download-btn app-download-btn"
         href="https://apps.apple.com/app/id6793932236"
         target="_blank"
         rel="noopener noreferrer"
-        >Download on App Store</a
       >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z"
+          />
+        </svg>
+        <span>Download for iOS</span>
+      </a>
       <button
         class="menu"
         id="menu"
@@ -2112,14 +3146,30 @@
             </p>
             <div class="hero-actions">
               <a
-                class="btn app-download-btn"
+                class="btn-app-store app-download-btn"
                 href="https://apps.apple.com/app/id6793932236"
                 target="_blank"
                 rel="noopener noreferrer"
-                >Download on the App Store</a
+                aria-label="Download on the App Store"
               >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z"
+                  />
+                </svg>
+                <span class="btn-app-store-text">
+                  <span class="btn-app-store-kicker">Download on the</span>
+                  <span class="btn-app-store-title">App Store</span>
+                </span>
+              </a>
               <a class="btn light" href="#how">See how it works</a>
             </div>
+            <a class="hero-rating-badge" href="#reviews">
+              <span class="hero-rating-score">5.0 ★</span>
+              <span class="hero-rating-label">App Store Rating</span>
+              <span class="hero-rating-dot" aria-hidden="true">•</span>
+              <span class="hero-rating-source">Live iOS Reviews</span>
+            </a>
             <div class="hero-note">
               Private by design — reflections are generated on your entry, never
               used to train models.
@@ -2186,6 +3236,101 @@
                 Over time, Yutova helps you notice the thread connecting them.
               </p>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Yutova Feels Different (Comparison) -->
+      <section
+        class="comparison-section"
+        id="comparison"
+        data-ga-section="why_yutova_feels_different"
+      >
+        <div class="wrap">
+          <div class="section-head reveal">
+            <h2>Why Yutova feels different</h2>
+            <p>
+              No endless chatbot back-and-forth. No streak guilt. No pretending
+              to be a therapist. Just space to hear yourself think clearly.
+            </p>
+          </div>
+          <div class="comparison-grid">
+            <article class="comparison-card reveal">
+              <div class="comparison-card-top">
+                <span class="comparison-kicker">TRADITIONAL JOURNALS</span>
+                <span class="comparison-pill">Day One, Apple Journal</span>
+              </div>
+              <h3>Passive digital notebooks</h3>
+              <p class="comparison-body">
+                Great for archiving photos and memories, but once you close an
+                entry, it sits untouched. They never help you notice recurring
+                emotional blind spots across months.
+              </p>
+              <ul class="comparison-list">
+                <li>Zero cross-entry pattern recognition</li>
+                <li>Blank-page friction when you feel stuck</li>
+                <li>You have to re-read hundreds of pages yourself</li>
+              </ul>
+              <div class="comparison-footer">
+                <span class="comparison-best"
+                  >Best for: Scrapbooks &amp; chronological logs</span
+                >
+              </div>
+            </article>
+
+            <article class="comparison-card reveal">
+              <div class="comparison-card-top">
+                <span class="comparison-kicker">CHATTY AI BOTS</span>
+                <span class="comparison-pill">Rosebud, Wysa</span>
+              </div>
+              <h3>Exhausting AI interrogation</h3>
+              <p class="comparison-body">
+                Designed around endless chat bubbles, streak pressure, and
+                faux-therapist coaching. Instead of quiet reflection, you spend
+                20 minutes answering rapid-fire bot follow-ups.
+              </p>
+              <ul class="comparison-list">
+                <li>Endless back-and-forth chat turns</li>
+                <li>Prescriptive "AI coach" or clinical framing</li>
+                <li>Streak counters that turn reflection into a chore</li>
+              </ul>
+              <div class="comparison-footer">
+                <span class="comparison-best"
+                  >Best for: Structured CBT chat exercises</span
+                >
+              </div>
+            </article>
+
+            <article class="comparison-card comparison-card-featured reveal">
+              <div class="comparison-card-top">
+                <span class="comparison-kicker">QUIET REFLECTION</span>
+                <span class="comparison-pill">Yutova</span>
+              </div>
+              <h3>Write once. Gain clarity.</h3>
+              <p class="comparison-body">
+                Speak or write freely without interruption. Yutova responds with
+                <strong>one grounded, non-judgmental reflection</strong> and
+                quietly links recurring <strong>Memory Threads</strong> over
+                time.
+              </p>
+              <ul class="comparison-list">
+                <li>Single calm reflection—never chat fatigue</li>
+                <li>Automatic Memory Threads across weeks &amp; years</li>
+                <li>AES-256 encrypted &amp; zero AI model training</li>
+              </ul>
+              <div class="comparison-footer">
+                <span class="comparison-best"
+                  >Best for: Private, self-directed clarity</span
+                >
+                <a
+                  class="comparison-demo-link app-download-btn"
+                  href="https://apps.apple.com/app/id6793932236"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Try demo →</a
+                >
+              </div>
+            </article>
           </div>
         </div>
       </section>
@@ -2282,12 +3427,22 @@
           </p>
           <div class="demo-cta-wrap reveal">
             <a
-              class="btn app-download-btn"
+              class="btn-app-store app-download-btn"
               href="https://apps.apple.com/app/id6793932236"
               target="_blank"
               rel="noopener noreferrer"
-              >Download on the App Store</a
+              aria-label="Download on the App Store"
             >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z"
+                />
+              </svg>
+              <span class="btn-app-store-text">
+                <span class="btn-app-store-kicker">Download on the</span>
+                <span class="btn-app-store-title">App Store</span>
+              </span>
+            </a>
           </div>
         </div>
       </section>
@@ -2450,12 +3605,22 @@
             </p>
             <div class="bg-action">
               <a
-                class="btn btn-accent app-download-btn"
+                class="btn-app-store app-download-btn"
                 href="https://apps.apple.com/app/id6793932236"
                 target="_blank"
                 rel="noopener noreferrer"
-                >Download on the App Store</a
+                aria-label="Download on the App Store"
               >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z"
+                  />
+                </svg>
+                <span class="btn-app-store-text">
+                  <span class="btn-app-store-kicker">Download on the</span>
+                  <span class="btn-app-store-title">App Store</span>
+                </span>
+              </a>
             </div>
           </div>
         </div>
@@ -2543,6 +3708,383 @@
                 </p>
               </div>
             </article>
+            <article class="feature reveal">
+              <span class="feature-icon feature-icon-svg" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="9" />
+                  <polygon
+                    points="15.5 8.5 13.4 13.4 8.5 15.5 10.6 10.6 15.5 8.5"
+                  />
+                </svg>
+              </span>
+              <div>
+                <h3>Guided Practices</h3>
+                <p>
+                  Short, step-by-step entries answered one question at a
+                  time—for gratitude, small wins, or a weekly look back.
+                </p>
+              </div>
+            </article>
+            <article class="feature reveal">
+              <span class="feature-icon feature-icon-svg" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <rect x="3" y="4" width="18" height="17" rx="3" />
+                  <line x1="8" y1="2" x2="8" y2="6" />
+                  <line x1="16" y1="2" x2="16" y2="6" />
+                  <line x1="3" y1="10" x2="21" y2="10" />
+                  <path d="m9 15 2 2 4-4" />
+                </svg>
+              </span>
+              <div>
+                <h3>7-Day Reflection Challenges</h3>
+                <p>
+                  Explore 10 multi-day themes with daily prompts, gentle
+                  reminders, and an AI summary when you finish.
+                </p>
+              </div>
+            </article>
+            <article class="feature reveal">
+              <span class="feature-icon feature-icon-svg" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <rect x="5" y="11" width="14" height="10" rx="2.5" />
+                  <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+                </svg>
+              </span>
+              <div>
+                <h3>Face ID Lock &amp; PDF Export</h3>
+                <p>
+                  Keep your journal protected with Face ID and export your
+                  entries and reflections as a clean PDF anytime.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Writing Modes Interactive Showcase -->
+      <section
+        class="modes-section"
+        id="writing-modes"
+        data-ga-section="writing_modes"
+      >
+        <div class="wrap">
+          <div class="section-head reveal">
+            <div class="eyebrow">THREE WAYS TO BEGIN</div>
+            <h2>Write Your Way — Guided, Free, or Step-by-Step</h2>
+            <p>
+              Switch between a gentle question, an open page, or structured
+              practices and 7-day challenges—every mode keeps your words private.
+            </p>
+          </div>
+
+          <div class="modes-showcase reveal">
+            <div class="modes-grid">
+              <!-- Left: Mode Selector + Feature Explanations -->
+              <div class="modes-controls">
+                <div class="modes-kicker">SELECT A JOURNALING MODE</div>
+                <div class="modes-tabs" role="tablist" aria-label="Journal modes">
+                  <button
+                    type="button"
+                    class="mode-tab is-active"
+                    role="tab"
+                    aria-selected="true"
+                    data-mode="guided"
+                  >
+                    <span class="mode-tab-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24">
+                        <path
+                          d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"
+                        />
+                      </svg>
+                    </span>
+                    <span class="mode-tab-title">Guided</span>
+                    <span class="mode-tab-sub">A question for you</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="mode-tab"
+                    role="tab"
+                    aria-selected="false"
+                    data-mode="free"
+                  >
+                    <span class="mode-tab-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24">
+                        <path
+                          d="M12 20h9M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"
+                        />
+                      </svg>
+                    </span>
+                    <span class="mode-tab-title">Free writing</span>
+                    <span class="mode-tab-sub">A blank page</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="mode-tab"
+                    role="tab"
+                    aria-selected="false"
+                    data-mode="practice"
+                  >
+                    <span class="mode-tab-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24">
+                        <line x1="8" y1="6" x2="21" y2="6" />
+                        <line x1="8" y1="12" x2="21" y2="12" />
+                        <line x1="8" y1="18" x2="21" y2="18" />
+                        <line x1="3" y1="6" x2="3.01" y2="6" />
+                        <line x1="3" y1="12" x2="3.01" y2="12" />
+                        <line x1="3" y1="18" x2="3.01" y2="18" />
+                      </svg>
+                    </span>
+                    <span class="mode-tab-title">Practice</span>
+                    <span class="mode-tab-sub">Short steps, one at a time</span>
+                  </button>
+                </div>
+
+                <div class="mode-detail is-active" data-mode-detail="guided">
+                  <h3>Guided — Never stare at a blank page</h3>
+                  <p>
+                    Pick what’s on your mind—like Relationships, Family, or Work
+                    &amp; Career—and Yutova offers a tailored prompt you can
+                    refresh anytime.
+                  </p>
+                  <ul class="mode-detail-list">
+                    <li>Context-aware daily prompt matched to your mood &amp; topic</li>
+                    <li>One-tap prompt refresh whenever you want a different angle</li>
+                    <li>Type, hold the mic to speak, or scan a handwritten page</li>
+                  </ul>
+                </div>
+
+                <div class="mode-detail" data-mode-detail="free">
+                  <h3>Free writing — Pure, uninterrupted space</h3>
+                  <p>
+                    Open a calm blank page with zero structure. Write or speak
+                    at your own pace, save privately, or ask for a reflection when
+                    you’re ready.
+                  </p>
+                  <ul class="mode-detail-list">
+                    <li>Optional life-area &amp; mood tags without getting in the way</li>
+                    <li>Built-in voice dictation and handwritten page scanner</li>
+                    <li>Save quietly or tap “Get my reflection” for one calm insight</li>
+                  </ul>
+                </div>
+
+                <div class="mode-detail" data-mode-detail="practice">
+                  <h3>Practice — Two structured ways to reflect</h3>
+                  <p>
+                    When you want gentle structure without guesswork, switch
+                    between quick 3-question templates and 7-day guided
+                    journeys.
+                  </p>
+                  <ul class="mode-detail-list">
+                    <li>Answer one focused question at a time at your own pace</li>
+                    <li>Every completed practice or challenge ends with an AI summary</li>
+                  </ul>
+                  <div class="mode-practice-options">
+                    <button
+                      type="button"
+                      class="mode-practice-option is-active"
+                      data-practice-view="single"
+                    >
+                      <strong>1. Single practices</strong>
+                      <span>Quick 3-question templates for Gratitude, Small Wins &amp; more.</span>
+                    </button>
+                    <button
+                      type="button"
+                      class="mode-practice-option"
+                      data-practice-view="challenges"
+                    >
+                      <strong>2. 7-Day Challenges</strong>
+                      <span>10 themed journeys with a 2-min meditation, prompt &amp; small action.</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Right: Live App UI Preview -->
+              <div class="modes-preview" aria-live="polite">
+                <!-- Guided Preview -->
+                <div class="mode-preview-panel is-active" data-mode-preview="guided">
+                  <div class="app-mock-header">
+                    <span class="app-mock-title">My journal</span>
+                    <span class="app-mock-preview-pill">App preview</span>
+                  </div>
+                  <div class="app-mock-chips">
+                    <span class="app-mock-chip">Relationships</span>
+                    <span class="app-mock-chip">Family</span>
+                    <span class="app-mock-chip">Work &amp; Career</span>
+                    <span class="app-mock-chip">Not sure</span>
+                  </div>
+                  <div class="app-mock-card">
+                    <div class="app-mock-card-eyebrow">TODAY'S PROMPT</div>
+                    <div class="app-mock-prompt">
+                      What is one thing that feels uncertain or unclear in your
+                      life right now?
+                    </div>
+                  </div>
+                  <div class="app-mock-editor">
+                    <div class="app-mock-placeholder">
+                      Start typing. Or hold the mic to speak, or scan a written
+                      page.
+                    </div>
+                    <div class="app-mock-toolbar">
+                      <span class="app-mock-scan">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M4 8V6a2 2 0 0 1 2-2h2" />
+                          <path d="M16 4h2a2 2 0 0 1 2 2v2" />
+                          <path d="M20 16v2a2 2 0 0 1-2 2h-2" />
+                          <path d="M8 20H6a2 2 0 0 1-2-2v-2" />
+                        </svg>
+                        Scan page
+                      </span>
+                      <span class="app-mock-mic" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                          <rect x="9" y="2" width="6" height="11" rx="3" />
+                          <path d="M5 10a7 7 0 0 0 14 0" />
+                          <line x1="12" y1="17" x2="12" y2="21" />
+                          <line x1="8" y1="21" x2="16" y2="21" />
+                        </svg>
+                      </span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Free Writing Preview -->
+                <div class="mode-preview-panel" data-mode-preview="free">
+                  <div class="app-mock-header">
+                    <span class="app-mock-title">My journal</span>
+                    <span class="app-mock-preview-pill">App preview</span>
+                  </div>
+                  <div class="app-mock-chips">
+                    <span class="app-mock-chip">Relationships</span>
+                    <span class="app-mock-chip">Family</span>
+                    <span class="app-mock-chip">Work &amp; Career</span>
+                    <span class="app-mock-chip">Not sure</span>
+                  </div>
+                  <div class="app-mock-editor">
+                    <div class="app-mock-placeholder">
+                      Start typing. Or hold the mic to speak, or scan a written
+                      page.
+                    </div>
+                    <div class="app-mock-toolbar">
+                      <span class="app-mock-scan">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M4 8V6a2 2 0 0 1 2-2h2" />
+                          <path d="M16 4h2a2 2 0 0 1 2 2v2" />
+                          <path d="M20 16v2a2 2 0 0 1-2 2h-2" />
+                          <path d="M8 20H6a2 2 0 0 1-2-2v-2" />
+                        </svg>
+                        Scan page
+                      </span>
+                      <span class="app-mock-mic" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                          <rect x="9" y="2" width="6" height="11" rx="3" />
+                          <path d="M5 10a7 7 0 0 0 14 0" />
+                          <line x1="12" y1="17" x2="12" y2="21" />
+                          <line x1="8" y1="21" x2="16" y2="21" />
+                        </svg>
+                      </span>
+                    </div>
+                  </div>
+                  <div class="app-mock-actions">
+                    <span class="app-mock-btn">Save entry</span>
+                    <span class="app-mock-btn is-primary"
+                      >Get my reflection →</span
+                    >
+                  </div>
+                </div>
+
+                <!-- Practice Preview -->
+                <div class="mode-preview-panel" data-mode-preview="practice">
+                  <div class="app-mock-header">
+                    <span class="app-mock-title">My journal</span>
+                    <span class="app-mock-preview-pill">App preview</span>
+                  </div>
+                  <div class="app-mock-segmented">
+                    <button
+                      type="button"
+                      class="app-mock-seg-btn is-active"
+                      data-practice-view="single"
+                    >
+                      Single practices
+                    </button>
+                    <button
+                      type="button"
+                      class="app-mock-seg-btn"
+                      data-practice-view="challenges"
+                    >
+                      Challenges
+                    </button>
+                  </div>
+
+                  <!-- Single Practices Sub-view -->
+                  <div
+                    class="app-practice-view is-active"
+                    data-practice-panel="single"
+                  >
+                    <div class="app-mock-card">
+                      <div class="app-mock-card-eyebrow">GRATITUDE • 5 TEMPLATES</div>
+                      <div class="app-mock-prompt" style="margin-bottom: 12px">
+                        Notice the little things that bring comfort, joy, and
+                        meaning to your life.
+                      </div>
+                      <div style="display: grid; gap: 8px">
+                        <div class="app-template-row">
+                          <span>One good thing</span>
+                          <span class="app-template-pill">3 questions</span>
+                        </div>
+                        <div class="app-template-row">
+                          <span>On a hard day</span>
+                          <span class="app-template-pill">3 questions</span>
+                        </div>
+                        <div class="app-template-row">
+                          <span>Someone who showed up</span>
+                          <span class="app-template-pill">3 questions</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Challenges Sub-view -->
+                  <div class="app-practice-view" data-practice-panel="challenges">
+                    <div class="app-mock-card">
+                      <div class="app-challenge-top">
+                        <span class="app-mock-card-eyebrow" style="margin: 0"
+                          >YOUR JOURNEY</span
+                        >
+                        <span class="app-template-pill"
+                          >3 of 7 days complete</span
+                        >
+                      </div>
+                      <div class="app-mock-prompt">Speak to Yourself Kindly</div>
+                      <p
+                        style="
+                          margin: 6px 0 0;
+                          font-size: 13px;
+                          color: var(--muted);
+                          line-height: 1.45;
+                        "
+                      >
+                        One two-minute meditation, one reflection, and one small
+                        action each day.
+                      </p>
+                      <div class="app-challenge-progress">
+                        <span></span>
+                      </div>
+                      <span class="app-mock-scan">Continue day 4 ›</span>
+                    </div>
+                    <div class="app-mock-chips">
+                      <span class="app-mock-chip">Growth</span>
+                      <span class="app-mock-chip">Gratitude</span>
+                      <span class="app-mock-chip">Self-kindness</span>
+                      <span class="app-mock-chip">Presence</span>
+                      <span class="app-mock-chip">Clarity</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -2558,6 +4100,62 @@
               thoughtful resources close.
             </p>
           </div>
+          <div class="library-highlights">
+            <article class="library-highlight-card reveal">
+              <span class="library-highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                  <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                </svg>
+              </span>
+              <h3>Books for Personal Growth</h3>
+              <p>
+                Thoughtful book recommendations matched to recurring journal
+                themes—from setting healthier work boundaries to navigating life
+                transitions.
+              </p>
+              <div class="library-highlight-footer">
+                Curated reading notes &amp; key takeaways
+              </div>
+            </article>
+
+            <article class="library-highlight-card is-warm reveal">
+              <span class="library-highlight-icon is-warm" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <rect x="9" y="2" width="6" height="11" rx="3" />
+                  <path d="M5 10a7 7 0 0 0 14 0" />
+                  <line x1="12" y1="17" x2="12" y2="21" />
+                  <line x1="8" y1="21" x2="16" y2="21" />
+                </svg>
+              </span>
+              <h3>Podcasts for Reflection</h3>
+              <p>
+                Specific podcast episodes selected for moments of overthinking,
+                creative burnout, or quiet Sunday morning walks.
+              </p>
+              <div class="library-highlight-footer">
+                Episode timestamps &amp; reflection prompts
+              </div>
+            </article>
+
+            <article class="library-highlight-card reveal">
+              <span class="library-highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                  />
+                </svg>
+              </span>
+              <h3>Grounding &amp; Mindfulness Exercises</h3>
+              <p>
+                Two-minute sensory resets and breathwork prompts when your
+                entries show racing thoughts or physical tension.
+              </p>
+              <div class="library-highlight-footer">
+                Simple, non-clinical calming resets
+              </div>
+            </article>
+          </div>
           <div class="library-marquee reveal">
             <div
               class="library-blur-edge library-blur-left"
@@ -2570,8 +4168,6 @@
             <div class="library-track">
               <!-- Primary Set -->
               <article class="library-card">
-                <h3>Books for Personal Growth and Self-Reflection</h3>
-                <p>Find relevant reading without endless searching.</p>
                 <div class="phone">
                   <img
                     src="assets/library-books.webp"
@@ -2583,11 +4179,6 @@
                 </div>
               </article>
               <article class="library-card">
-                <h3>Podcasts for Reflection and Personal Growth</h3>
-                <p>
-                  Listen to thoughtful voices that support reflection and
-                  growth.
-                </p>
                 <div class="phone">
                   <img
                     src="assets/library-podcasts.webp"
@@ -2599,10 +4190,6 @@
                 </div>
               </article>
               <article class="library-card">
-                <h3>Grounding and Mindfulness Exercises</h3>
-                <p>
-                  Simple, guided practices for when your mind needs a pause.
-                </p>
                 <div class="phone">
                   <img
                     src="assets/library-exercises.webp"
@@ -2616,8 +4203,6 @@
 
               <!-- Duplicate Set 1 for seamless infinite loop -->
               <article class="library-card" aria-hidden="true">
-                <h3>Books for Personal Growth and Self-Reflection</h3>
-                <p>Find relevant reading without endless searching.</p>
                 <div class="phone">
                   <img
                     src="assets/library-books.webp"
@@ -2629,11 +4214,6 @@
                 </div>
               </article>
               <article class="library-card" aria-hidden="true">
-                <h3>Podcasts for Reflection and Personal Growth</h3>
-                <p>
-                  Listen to thoughtful voices that support reflection and
-                  growth.
-                </p>
                 <div class="phone">
                   <img
                     src="assets/library-podcasts.webp"
@@ -2645,10 +4225,6 @@
                 </div>
               </article>
               <article class="library-card" aria-hidden="true">
-                <h3>Grounding and Mindfulness Exercises</h3>
-                <p>
-                  Simple, guided practices for when your mind needs a pause.
-                </p>
                 <div class="phone">
                   <img
                     src="assets/library-exercises.webp"
@@ -2662,8 +4238,6 @@
 
               <!-- Duplicate Set 2 for wide monitors -->
               <article class="library-card" aria-hidden="true">
-                <h3>Books for Personal Growth and Self-Reflection</h3>
-                <p>Find relevant reading without endless searching.</p>
                 <div class="phone">
                   <img
                     src="assets/library-books.webp"
@@ -2675,11 +4249,6 @@
                 </div>
               </article>
               <article class="library-card" aria-hidden="true">
-                <h3>Podcasts for Reflection and Personal Growth</h3>
-                <p>
-                  Listen to thoughtful voices that support reflection and
-                  growth.
-                </p>
                 <div class="phone">
                   <img
                     src="assets/library-podcasts.webp"
@@ -2691,10 +4260,6 @@
                 </div>
               </article>
               <article class="library-card" aria-hidden="true">
-                <h3>Grounding and Mindfulness Exercises</h3>
-                <p>
-                  Simple, guided practices for when your mind needs a pause.
-                </p>
                 <div class="phone">
                   <img
                     src="assets/library-exercises.webp"
@@ -2796,6 +4361,7 @@
               <p class="pricing-description">
                 Everything you need to begin a daily practice.
               </p>
+              <p class="pricing-list-label">Included in Free</p>
               <ul>
                 <li>Unlimited journaling, write or speak</li>
                 <li>Gentle reflections on every entry</li>
@@ -2824,16 +4390,14 @@
               <p class="pricing-description">
                 For the flexible month-to-month conversation with yourself.
               </p>
+              <p class="pricing-list-label">Everything in Free, plus</p>
               <ul>
                 <li>Weekly, monthly &amp; yearly reports</li>
-                <li>Better AI reflection depth</li>
-                <li>Priority AI models</li>
-                <li>Unlimited history</li>
-                <li>Unlimited voice journaling</li>
+                <li>Deeper AI reflections &amp; priority models</li>
+                <li>Unlimited history &amp; voice journaling</li>
                 <li>Unlimited library recommendations</li>
-                <li>Face ID protection</li>
-                <li>Export data (PDF)</li>
-                <li>Entries/reflections deletion</li>
+                <li>Face ID lock &amp; PDF data export</li>
+                <li>Delete entries &amp; reflections anytime</li>
               </ul>
               <div class="pricing-action">
                 <a
@@ -2858,16 +4422,14 @@
               <p class="pricing-description">
                 For the longer conversation with yourself.
               </p>
+              <p class="pricing-list-label">Everything in Free, plus</p>
               <ul>
                 <li>Weekly, monthly &amp; yearly reports</li>
-                <li>Better AI reflection depth</li>
-                <li>Priority AI models</li>
-                <li>Unlimited history</li>
-                <li>Unlimited voice journaling</li>
+                <li>Deeper AI reflections &amp; priority models</li>
+                <li>Unlimited history &amp; voice journaling</li>
                 <li>Unlimited library recommendations</li>
-                <li>Face ID protection</li>
-                <li>Export data (PDF)</li>
-                <li>Entries/reflections deletion</li>
+                <li>Face ID lock &amp; PDF data export</li>
+                <li>Delete entries &amp; reflections anytime</li>
               </ul>
               <div class="pricing-action">
                 <a
@@ -2881,6 +4443,65 @@
                   7-day free trial, then $69.99/yr • Cancel anytime
                 </p>
               </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- App Store Reviews -->
+      <section
+        class="reviews-section"
+        id="reviews"
+        data-ga-section="reviews"
+      >
+        <div class="wrap">
+          <div class="reviews-grid">
+            <article class="review-card reveal">
+              <div class="review-card-top">
+                <span class="review-stars" aria-label="5 out of 5 stars"
+                  >★★★★★</span
+                >
+                <span class="review-source">App Store Review</span>
+              </div>
+              <p class="review-quote">
+                “The reflections feel warm and thoughtful, not like a generic AI
+                response. It doesn’t try to fix everything or tell me what to
+                do. It simply helps me understand what might be underneath my
+                thoughts.”
+              </p>
+              <div class="review-author">— Yourfearr00</div>
+            </article>
+
+            <article class="review-card reveal">
+              <div class="review-card-top">
+                <span class="review-stars" aria-label="5 out of 5 stars"
+                  >★★★★★</span
+                >
+                <span class="review-source">App Store Review</span>
+              </div>
+              <p class="review-quote">
+                “I recently started journaling again, and this tool has been
+                really helpful! It’s simple to use, makes reflecting on my
+                thoughts and feelings easier, and helps me understand myself a
+                little better every day. Definitely worth trying!”
+              </p>
+              <div class="review-author">— Hasmik Lorikyan</div>
+            </article>
+
+            <article class="review-card reveal">
+              <div class="review-card-top">
+                <span class="review-stars" aria-label="5 out of 5 stars"
+                  >★★★★★</span
+                >
+                <span class="review-source">App Store Review</span>
+              </div>
+              <p class="review-quote">
+                “Just downloaded Yutova and I’m really enjoying it so far! I
+                love how easy it is to just write down whatever is on my mind
+                and then get a little reflection back. Excited to keep using
+                it!”
+              </p>
+              <div class="review-author">— Lilittt99</div>
             </article>
           </div>
         </div>
@@ -3070,12 +4691,22 @@
             </p>
             <div class="final-cta-actions">
               <a
-                class="btn btn-accent app-download-btn"
+                class="btn-app-store app-download-btn"
                 href="https://apps.apple.com/app/id6793932236"
                 target="_blank"
                 rel="noopener noreferrer"
-                >Download on the App Store</a
+                aria-label="Download on the App Store"
               >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z"
+                  />
+                </svg>
+                <span class="btn-app-store-text">
+                  <span class="btn-app-store-kicker">Download on the</span>
+                  <span class="btn-app-store-title">App Store</span>
+                </span>
+              </a>
               <span class="final-cta-subline"
                 >Free to start · No credit card required</span
               >
@@ -3321,6 +4952,54 @@
       document
         .querySelectorAll(".reveal")
         .forEach((el) => observer.observe(el));
+
+      // Interactive Writing Modes Showcase
+      const modeTabs = document.querySelectorAll(".mode-tab[data-mode]");
+      const modeDetails = document.querySelectorAll("[data-mode-detail]");
+      const modePreviews = document.querySelectorAll("[data-mode-preview]");
+      const practiceTriggers = document.querySelectorAll("[data-practice-view]");
+      const practicePanels = document.querySelectorAll("[data-practice-panel]");
+
+      modeTabs.forEach((tab) => {
+        tab.addEventListener("click", () => {
+          const targetMode = tab.getAttribute("data-mode");
+          modeTabs.forEach((btn) => {
+            const active = btn === tab;
+            btn.classList.toggle("is-active", active);
+            btn.setAttribute("aria-selected", active ? "true" : "false");
+          });
+          modeDetails.forEach((el) =>
+            el.classList.toggle(
+              "is-active",
+              el.getAttribute("data-mode-detail") === targetMode,
+            ),
+          );
+          modePreviews.forEach((el) =>
+            el.classList.toggle(
+              "is-active",
+              el.getAttribute("data-mode-preview") === targetMode,
+            ),
+          );
+        });
+      });
+
+      practiceTriggers.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const view = btn.getAttribute("data-practice-view");
+          practiceTriggers.forEach((el) =>
+            el.classList.toggle(
+              "is-active",
+              el.getAttribute("data-practice-view") === view,
+            ),
+          );
+          practicePanels.forEach((el) =>
+            el.classList.toggle(
+              "is-active",
+              el.getAttribute("data-practice-panel") === view,
+            ),
+          );
+        });
+      });
     </script>
   </body>
 </html>
