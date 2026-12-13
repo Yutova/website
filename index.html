@@ -244,6 +244,10 @@
         transform: translateY(-0.5px);
       }
 
+      .nav-mobile-cta {
+        display: none;
+      }
+
       .btn.light {
         background: transparent;
         color: var(--ink);
@@ -1139,41 +1143,15 @@
 
       .final-cta-actions {
         display: flex;
-        align-items: center;
-        gap: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
         margin-top: 34px;
-        flex-wrap: wrap;
       }
 
       .final-cta-subline {
         color: rgba(255, 253, 250, 0.75);
         font-size: 14px;
-      }
-
-      .final-platform-badges {
-        display: flex;
-        gap: 12px;
-        margin-top: 24px;
-        flex-wrap: wrap;
-      }
-
-      .platform-badge {
-        font-size: 12.5px;
-        padding: 6px 14px;
-        border-radius: var(--radius-pill);
-        font-weight: 500;
-      }
-
-      .platform-badge-active {
-        background: rgba(255, 255, 255, 0.16);
-        border: 1px solid rgba(255, 255, 255, 0.35);
-        color: #fffdfa;
-      }
-
-      .platform-badge-muted {
-        background: rgba(0, 0, 0, 0.2);
-        border: 1px solid rgba(255, 255, 255, 0.15);
-        color: rgba(255, 253, 250, 0.6);
       }
 
       .memory-section {
@@ -1493,11 +1471,11 @@
       }
 
       .modes-showcase {
-        background: var(--color-on-dark);
-        border: 1px solid var(--line);
+        background: #e8eee4;
+        border: 1px solid rgba(56, 97, 63, 0.24);
         border-radius: 28px;
         padding: 32px;
-        box-shadow: 0 4px 20px rgba(44, 41, 34, 0.04);
+        box-shadow: 0 16px 40px -16px rgba(56, 97, 63, 0.22);
       }
 
       .modes-grid {
@@ -1512,13 +1490,30 @@
         flex-direction: column;
       }
 
+      .modes-kicker-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-bottom: 14px;
+      }
+
       .modes-kicker {
         font-size: 11.5px;
         font-weight: 700;
         letter-spacing: 0.08em;
         text-transform: uppercase;
-        color: var(--muted);
-        margin-bottom: 14px;
+        color: var(--accent);
+      }
+
+      .modes-hint {
+        padding: 3px 10px;
+        border-radius: var(--radius-pill);
+        background: rgba(56, 97, 63, 0.1);
+        color: var(--accent);
+        font-size: 11.5px;
+        font-weight: 600;
       }
 
       .modes-tabs {
@@ -1537,7 +1532,7 @@
         padding: 16px 14px;
         border-radius: 20px;
         border: 1px solid var(--line);
-        background: var(--paper);
+        background: var(--color-on-dark);
         color: var(--ink);
         cursor: pointer;
         transition:
@@ -1613,7 +1608,7 @@
         flex-grow: 1;
         padding: 22px 22px 20px;
         border-radius: 20px;
-        background: var(--paper);
+        background: var(--color-on-dark);
         border: 1px solid var(--line);
       }
 
@@ -1675,7 +1670,7 @@
         padding: 12px 14px;
         border-radius: 14px;
         border: 1px solid var(--line);
-        background: var(--color-on-dark);
+        background: var(--paper);
         cursor: pointer;
         transition:
           border-color 0.2s ease,
@@ -1704,7 +1699,7 @@
 
       /* Right Live App Preview */
       .modes-preview {
-        background: var(--paper);
+        background: var(--color-on-dark);
         border: 1px solid var(--line);
         border-radius: 22px;
         padding: 22px;
@@ -1745,7 +1740,7 @@
       .app-mock-preview-pill {
         padding: 3px 10px;
         border-radius: var(--radius-pill);
-        background: var(--color-on-dark);
+        background: var(--paper);
         border: 1px solid var(--line);
         color: var(--muted);
         font-size: 10.5px;
@@ -1778,7 +1773,7 @@
         gap: 6px;
         padding: 6px 12px;
         border-radius: var(--radius-pill);
-        background: var(--color-on-dark);
+        background: var(--paper);
         border: 1px solid var(--line);
         font-size: 12.5px;
         font-weight: 500;
@@ -1786,7 +1781,7 @@
       }
 
       .app-mock-card {
-        background: var(--color-on-dark);
+        background: var(--paper);
         border: 1px solid var(--line);
         border-radius: 18px;
         padding: 16px 18px;
@@ -1813,7 +1808,7 @@
         flex-direction: column;
         justify-content: space-between;
         min-height: 130px;
-        background: var(--color-on-dark);
+        background: var(--paper);
         border: 1px solid var(--line);
         border-radius: 18px;
         padding: 16px 18px;
@@ -1886,7 +1881,7 @@
         font-size: 13px;
         font-weight: 600;
         border: 1px solid var(--line);
-        background: var(--color-on-dark);
+        background: var(--paper);
         color: var(--accent);
       }
 
@@ -1902,7 +1897,7 @@
         gap: 4px;
         padding: 4px;
         border-radius: var(--radius-pill);
-        background: var(--color-on-dark);
+        background: var(--paper);
         border: 1px solid var(--line);
       }
 
@@ -1942,7 +1937,8 @@
         gap: 10px;
         padding: 10px 14px;
         border-radius: 12px;
-        background: var(--paper);
+        background: var(--color-on-dark);
+        border: 1px solid var(--line);
         font-size: 13.5px;
         font-weight: 600;
         color: var(--ink);
@@ -2747,6 +2743,15 @@
           display: none;
         }
 
+        .nav-links .nav-mobile-cta,
+        .nav-links .nav-mobile-cta:hover {
+          display: inline-flex;
+          width: 100%;
+          max-width: 260px;
+          margin-top: 4px;
+          color: var(--color-on-dark);
+        }
+
         .hero-grid {
           grid-template-columns: 1fr;
           gap: 36px;
@@ -3106,6 +3111,19 @@
         <a href="#privacy">Privacy</a>
         <a href="#pricing">Pricing</a>
         <a href="#faq">FAQ</a>
+        <a
+          class="btn btn-dark nav-download-btn nav-mobile-cta app-download-btn"
+          href="https://apps.apple.com/app/id6793932236"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z"
+            />
+          </svg>
+          <span>Download for iOS</span>
+        </a>
       </div>
       <a
         class="btn btn-dark nav-download-btn app-download-btn"
@@ -3782,7 +3800,10 @@
             <div class="modes-grid">
               <!-- Left: Mode Selector + Feature Explanations -->
               <div class="modes-controls">
-                <div class="modes-kicker">SELECT A JOURNALING MODE</div>
+                <div class="modes-kicker-row">
+                  <span class="modes-kicker">SELECT A JOURNALING MODE</span>
+                  <span class="modes-hint">Click a mode to preview</span>
+                </div>
                 <div class="modes-tabs" role="tablist" aria-label="Journal modes">
                   <button
                     type="button"
@@ -4469,7 +4490,7 @@
                 do. It simply helps me understand what might be underneath my
                 thoughts.”
               </p>
-              <div class="review-author">— Yourfearr00</div>
+              <div class="review-author">— Y.</div>
             </article>
 
             <article class="review-card reveal">
@@ -4485,7 +4506,7 @@
                 thoughts and feelings easier, and helps me understand myself a
                 little better every day. Definitely worth trying!”
               </p>
-              <div class="review-author">— Hasmik Lorikyan</div>
+              <div class="review-author">— H. L.</div>
             </article>
 
             <article class="review-card reveal">
@@ -4501,7 +4522,7 @@
                 and then get a little reflection back. Excited to keep using
                 it!”
               </p>
-              <div class="review-author">— Lilittt99</div>
+              <div class="review-author">— L.</div>
             </article>
           </div>
         </div>
@@ -4709,14 +4730,6 @@
               </a>
               <span class="final-cta-subline"
                 >Free to start · No credit card required</span
-              >
-            </div>
-            <div class="final-platform-badges">
-              <span class="platform-badge platform-badge-active"
-                >Available on iOS</span
-              >
-              <span class="platform-badge platform-badge-muted"
-                >Android — Coming soon</span
               >
             </div>
           </div>
